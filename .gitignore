@@ -1,0 +1,7 @@
+# لا تمنع رفع أي شيء من المجلدات الأساسية
+!assets/
+!assets/css/
+!assets/js/
+!assets/images/
+!*.html
+!vercel.json
